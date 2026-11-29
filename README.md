@@ -1,5 +1,14 @@
 # grove
 
+> **Archived.** This repository moved into
+> [Ravel](https://github.com/Linkuistics/Ravel). Grove's programs are in
+> [`looper/`](https://github.com/Linkuistics/Ravel/tree/main/looper), and its core skills are in
+> [`skills/looper/`](https://github.com/Linkuistics/Ravel/tree/main/skills/looper). Make each change there. This
+> repository is read-only. It keeps the history from before the move.
+>
+> Its open issues are in [Ravel's issues](https://github.com/Linkuistics/Ravel/issues).
+> Grove v22.15.0 is the last Grove release.
+
 <!-- tc: pending because the conversion has not reached this part of the document -->
 
 Grove is a hierarchical, self-extending workstream tool for AI coding agents.

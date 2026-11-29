@@ -98,7 +98,7 @@ The external Ravel boundary has the last row:
 | `ordinal-fs-tree` | *entry*, *leaf*, *node*, *ordinal*, *key*, *distinguished child*, *snapshot*, *guard*, *refusal*, *sought*, *promote* | [`docs/ordinal-fs-tree/CONTEXT.md`](./docs/ordinal-fs-tree/CONTEXT.md) |
 | `jj-workspace` | *workspace*, *main repo*, *control directory*, *namespace*, *tracked*, *commit*, *change id* | none — the words are Jujutsu's, with Jujutsu's meanings |
 | `grove-loop`, with `grove`, `grove-llm` and the `grove-tui` reader over it | **Session kind**, **Work-item handle**, **Position**, **Permanent key**, **Leaf**, **Node directory**, **Node file**, **Brief chain**, **Selection**, **Driver lease**, **Session epoch**, **Launch directory**, **Teardown record**, **Guaranteed core**, **Stated VCS** | [`CONTEXT.md`](./CONTEXT.md) <!-- tc: depart long-sentence because the cell lists glossary terms and cannot split --> |
-| the `grove` plugin | **Spine skill**, **Kind skill**, **Composed loaded path**, **Condition** / **procedure**, **Loop-step reference file** | [`CONTEXT.md`](./CONTEXT.md) for the terms, [`plugins/CONTEXT.md`](./plugins/CONTEXT.md) for packaging and delivery |
+| the `grove` plugin | **Spine skill**, **Kind skill**, **Non-kind skill**, **Composed loaded path**, **Condition** / **procedure**, **Loop-step reference file** | [`CONTEXT.md`](./CONTEXT.md) for the terms, [`plugins/CONTEXT.md`](./plugins/CONTEXT.md) for packaging and delivery |
 | Ravel (external) | *policy*, *selected command*, *parameter*, *owner settings*, *choice file*, *context*, opaque *result* | [Ravel specification](https://github.com/Linkuistics/Ravel/blob/v1.0.0/docs/specs/session-execution.md). Grove's **Original creator**, **Creator reference** and **Grove adapter** remain in [`CONTEXT.md`](./CONTEXT.md) |
 
 The `jj-workspace` row is the one that had to be *bought*. The crate refuses to
@@ -256,6 +256,7 @@ does not name each fail the test.
 | [`jj-is-the-only-lane`](docs/adr/jj-is-the-only-lane.md) | grove |
 | [`obligations-follow-context-not-artifact`](docs/adr/obligations-follow-context-not-artifact.md) | grove |
 | [`one-live-driver-per-working-tree`](docs/adr/one-live-driver-per-working-tree.md) | grove |
+| [`outside-grove-the-visual-guide-is-read-in-place`](docs/adr/outside-grove-the-visual-guide-is-read-in-place.md) | skills |
 | [`oversized-evidence-stays-out-of-main`](docs/adr/oversized-evidence-stays-out-of-main.md) | grove |
 | [`policy-evaluation-precedes-the-launch`](docs/adr/policy-evaluation-precedes-the-launch.md) | grove |
 | [`restatement-declares-its-class`](docs/adr/restatement-declares-its-class.md) | grove |
@@ -265,6 +266,14 @@ does not name each fail the test.
 | [`the-launched-child-is-a-job`](docs/adr/the-launched-child-is-a-job.md) | grove |
 | [`codex-skill-provisioning`](docs/specs/codex-skill-provisioning.md) | grove |
 | [`coordinated-release`](docs/specs/coordinated-release.md) | grove |
+| [`decomposition-catalogue`](docs/specs/decomposition-catalogue.md) | skills |
+| [`decomposition-catalogue-entry`](docs/specs/decomposition-catalogue-entry.md) | skills |
+| [`decomposition-catalogue-routes`](docs/specs/decomposition-catalogue-routes.md) | skills |
+| [`decomposition-existing-system`](docs/specs/decomposition-existing-system.md) | skills |
+| [`decomposition-origin-evidence`](docs/specs/decomposition-origin-evidence.md) | skills |
+| [`decomposition-process`](docs/specs/decomposition-process.md) | skills |
+| [`decomposition-process/README`](docs/specs/decomposition-process/README.md) | skills |
+| [`decomposition-views`](docs/specs/decomposition-views.md) | skills |
 | [`documentation-guidance`](docs/specs/documentation-guidance.md) | grove |
 | [`doubt-grove-review-mechanics`](docs/specs/doubt-grove-review-mechanics.md) | grove |
 | [`external-pack-contract`](docs/specs/external-pack-contract.md) | grove |

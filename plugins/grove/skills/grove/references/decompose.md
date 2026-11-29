@@ -143,6 +143,42 @@ enough to graduate. There is no third option: laziness means a leaf either exist
 or it does not, so a speculative leaf is the wrong shape for fog and the dim view
 is otherwise simply lost.
 
+## Checking the tree against its purpose
+
+Two failures grow one sound-looking leaf at a time, so no single session sees
+them: a **rabbit hole**, where the tree deepens on a sub-goal the root never
+asked for, and **the perfect becoming the enemy of the good**, where gates and
+repair cycles hold back a first usable version.
+
+**When.** Not every session — only one that grows or closes structure: a
+decomposition, the first step of a review chain, a node's close, a series'
+next pass.
+
+**What it compares.** The live tree under the node you are growing or closing,
+and the output this leaf is about to plan, against the **root** brief's `Goal`
+and `Done when`. Not against the parent brief alone: the parent may be the
+drift.
+
+**The signals.**
+
+- *A rabbit hole:* depth or leaf count grows under a sub-goal that no brief
+  between it and the root names as necessary; or a chain produces only more
+  chain — leaves whose deliverable is the next leaf's charter rather than
+  anything the root goal consumes.
+- *The perfect over the good:* repeated review-and-repair cycles on work no
+  consumer has used yet; or a gate ahead of the first usable version that the
+  root brief does not require.
+
+**Who acts.** A signal is not a verdict, and the session prunes, freezes and
+reorders nothing on it (constraint 5; pruning is the human's,
+`references/retire.md`). Finish and commit your own leaf, then hand the human a
+framed trade-off as `references/execute.md` directs — continue, narrow, or
+freeze scope and proceed — with the leaves, depths or cycles that tripped it
+and the root-brief text they fail to trace to. AFK, that is a stop without the
+completion signal. Only a signal you can point at in the tree earns the stop; a
+hunch does not. The check is a read and writes nothing when nothing trips — one
+that grows leaves or reviews of its own has become what it looks for.
+
 ## Commissioning prior-art research
 
 A leaf whose design depends on lessons prior tools learned the hard way — and

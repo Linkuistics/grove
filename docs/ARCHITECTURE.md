@@ -1879,7 +1879,7 @@ bought, besides the one that decision 1 argues for.
 The principal checks are one command:
 
 ```sh
-bash scripts/check.sh
+mise exec -- task check
 ```
 
 The script owns the check list: formatting, shell and Rust linting, plugin
@@ -1891,6 +1891,19 @@ provenance fixtures. The gate resolves Ravel from PATH;
 `GROVE_TEST_RAVEL` selects another installed public executable.
 No bundled dispatch worker or probes are built. The script announces the
 resolved toolchain and reports each failed check.
+
+The project `mise.toml` selects Bun 1.4.3 and Zig 0.17.0 for these checks.
+The caller fixtures currently require an independently installed Ravel 1.1.0
+prefix with `libexec/ravel/sdk/index.d.ts` and
+`libexec/ravel/examples/static.d.ts`. Ravel 2.0.0 does not expose that layout.
+If the default Ravel has advanced, select the compatible public front explicitly:
+
+```sh
+GROVE_TEST_RAVEL=/path/to/ravel/1.1.0/bin/ravel mise exec -- task check
+mise exec -- task ravel:policy RAVEL=/path/to/ravel/1.1.0/bin/ravel
+```
+
+These selections leave owner settings and the default installed Ravel unchanged.
 
 The two conformance scripts are the methodology's own, and they are shell rather
 than Rust because the thing they assert about — the composed loaded path of an

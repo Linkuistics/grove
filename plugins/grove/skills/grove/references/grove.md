@@ -79,6 +79,11 @@ the skill's absence:
   it is `references/execute.md`. Use the documented project and machine
   environment, and keep the project's reusable task entry point. The skill
   supplies the personal setup details when that setup is present.
+- **The `decomposition-design` skill** — bounded redesign campaigns, for design
+  and planning. What binds without it is Grove's own design artifact
+  requirements and the working-increment search of `grove-planning`. The skill
+  improves how a session compares alternatives. It never changes what a session
+  must write.
 
 The dependency is in the documentation, and no installer enforces it. Absence
 changes how *well* a session writes these artifacts. It never changes *what*

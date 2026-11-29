@@ -123,6 +123,9 @@ the brief chain root→leaf, and the task file. Nothing else by reflex.
   the test in `references/decompose.md`.
 - When you foresee work you cannot yet state precisely, follow
   `references/decompose.md`.
+- When a session grows or closes structure — a decomposition, a review chain's
+  first step, a node's close, a series' next pass — check the tree against the
+  root brief as `references/decompose.md` directs.
 - When a design needs lessons this codebase cannot show, follow
   `references/decompose.md`.
 - When the work is done, retire the leaf as `references/retire.md` directs,

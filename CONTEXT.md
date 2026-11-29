@@ -299,7 +299,7 @@ That noticing was always the session's, and it is the whole of what the delivery
 change is judged on.
 
 <a id="spine-skill"></a>
-### Spine skill / kind skill
+### Spine skill / kind skill / non-kind skill
 
 The species of the methodology's skills, whose source is authoritative
 for Homebrew installation and Ravel delivery
@@ -316,12 +316,20 @@ kind exists **iff** a skill of that name exists, so nothing enumerates them.
 **Nowhere twice** is the property, and it is the same one
 [[Condition]] / [[procedure]] already files: the two halves cannot both claim the
 family text.
+A **non-kind skill** is any other skill the plugin ships. Its directory has no
+`grove-` prefix, so it is never a kind; it serves work outside a session's
+lifecycle, such as `visual-design-discussion`, which reads `grove-design`'s
+visual guide in place from outside Grove
+(ADR *outside-grove-the-visual-guide-is-read-in-place*).
 _Avoid_: reading a directed load as a selection. The member's skill names one
 file; the session chooses nothing, which is the property the wording micro-test
 found load-bearing.
 _Avoid_: a manifest of kinds anywhere — in the machinery, in the conformance
 runner, or in the spine. Writing one is the signal that the openness has been
 lost.
+_Avoid_: a `grove-` name for a non-kind skill, or invoking a kind skill from
+outside Grove to reach its reference. The prefix is what makes a directory a
+kind, and a kind skill's body opens by loading the spine.
 
 <a id="composed-loaded-path"></a>
 ### Composed loaded path
@@ -1562,6 +1570,17 @@ use ("brief chain", "review chain"). Only sense 1 heads a verb name
 (`brief-chain`), and sense 2 no longer names any verb at all: a review chain is
 built with plain `leaf-add` calls, so there is nothing left for a bare "chain" to
 head ambiguously.
+
+**"Standalone"** carries two senses in this repository:
+
+1. A **standalone invocation** — `grove run KIND`, one configured kind run in a
+   confined child without a grove (`docs/specs/standalone-invocations.md`).
+2. Work **outside any Grove tree**, as the decomposition specs use it: a
+   campaign run without Grove, or a reader reaching `grove-design`'s visual
+   guide through a [[Non-kind skill]].
+
+Sense 2 never runs a kind, and sense 1 always does. In Grove's own text,
+"standalone" means sense 1; write "outside Grove" for sense 2.
 
 **`CONTEXT.md` is two artifacts sharing one file**, and whether they can be
 separated is open. One is a stakeholder-shareable ubiquitous language: what a

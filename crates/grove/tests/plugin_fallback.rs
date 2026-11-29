@@ -148,6 +148,16 @@ struct Citation {
 /// the duplication the ownership inventory exists to remove.
 const CITATIONS: &[Citation] = &[
     Citation {
+        file: "grove-planning/SKILL.md",
+        skill: "decomposition-design",
+        binds: "the search binds whether or not that skill is installed",
+    },
+    Citation {
+        file: "grove/references/grove.md",
+        skill: "decomposition-design",
+        binds: "what binds without it is grove's own design artifact requirements",
+    },
+    Citation {
         file: "grove/ADR-FORMAT.md",
         skill: "decision-records",
         binds: "what binds without it is stated here",
@@ -296,8 +306,8 @@ fn the_citation_registry_is_exhaustive_over_the_corpus() {
     // broken-marker failure cannot pass as a clean audit.
     assert_eq!(
         found.len(),
-        11,
-        "the shipped skill set carries eleven audited citations across seven files: {found:?}"
+        13,
+        "the shipped skill set carries thirteen audited citations across eight files: {found:?}"
     );
 }
 

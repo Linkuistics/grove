@@ -55,6 +55,33 @@ stood at the graft — a closed record, not part of the versioned sequence above
 
 ## Unreleased
 
+### Added
+
+- `linkuistics` / `decomposition-design`: add a candidate method for bounded
+  redesign campaigns, at `plugins/linkuistics/skills/decomposition-design`. No
+  installation ships it yet. The method declares scenarios and bounds before
+  it generates alternatives, and it selects the next entanglement. It draws
+  materially different alternatives from a strategy catalogue of 124 entries.
+  Every entry is untested. The method takes separate behaviour and improvement
+  verdicts, and it designs the transition of an existing system. Three worked
+  examples pair each case with a contrasting one. No trial has yet shown the
+  method effective.
+- `crates/decomposition-catalogue` and the `scripts/catalogue-*.sh` scripts
+  build, search and check the catalogue. `docs/catalogue-evidence/` holds the
+  admission record of each entry.
+- `docs/research/` holds the decomposition surveys and their synthesis.
+  `docs/specs/` holds the decomposition process, the existing-system process
+  and the catalogue contracts.
+- `grove`: the spine has a scope-and-proportion check. A session that grows or
+  closes structure compares the tree with the root brief. It hands any
+  evidenced rabbit hole to the human as a trade-off, and it does not prune or
+  freeze scope itself.
+
+### Changed
+
+- `grove`: the spine and `grove-planning` route redesign campaigns to
+  `decomposition-design`. Each citation states what binds without the plugin.
+
 ## v22.14.0
 
 ### Added

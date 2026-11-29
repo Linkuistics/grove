@@ -55,6 +55,9 @@ methodology and documentation often form dependency-ordered groves when every
 handoff remains green. A new schema and the only reader that makes it usable do
 not: neither half is a working increment on its own.
 
+Apply this search to a design from the `decomposition-design` skill as to any
+other design. The search binds whether or not that skill is installed.
+
 Only then cut the current increment into session-sized leaves. Tie each
 prerequisite to the next working behavior and its finite handoff. Before creating
 them, apply the placement test in `grove/references/decompose.md`: work that fits

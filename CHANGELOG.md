@@ -55,6 +55,8 @@ stood at the graft — a closed record, not part of the versioned sequence above
 
 ## Unreleased
 
+## v22.15.0
+
 ### Added
 
 - `linkuistics` / `decomposition-design`: add a candidate method for bounded
